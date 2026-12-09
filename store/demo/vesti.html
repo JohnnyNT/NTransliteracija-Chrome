@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="sr-Latn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gradske novine – Kultura</title>
+  <!-- An invented news page, used only for the pictures in the store listing
+       (scripts/store-images.mjs). The site, the people and the news are made up. -->
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 15px/1.5 Inter, "DejaVu Sans", system-ui, sans-serif; color: #1b2430; background: #fff; }
+    .top { display: flex; align-items: baseline; gap: 18px; padding: 14px 24px 12px; border-bottom: 3px solid #b3261e; }
+    .logo { font: 800 23px/1 "DejaVu Serif", Georgia, serif; letter-spacing: -0.01em; white-space: nowrap; }
+    nav { display: flex; gap: 13px; font-weight: 600; font-size: 13px; color: #44505f; white-space: nowrap; }
+    nav .here { color: #b3261e; }
+    main { padding: 16px 24px 0; }
+    .tag { font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #b3261e; }
+    h1 { margin: 6px 0 10px; font: 800 27px/1.2 "DejaVu Serif", Georgia, serif; }
+    .lead { margin: 0 0 14px; font-size: 16px; color: #2d3948; }
+    .photo {
+      height: 108px; border-radius: 6px; margin-bottom: 6px;
+      background:
+        linear-gradient(180deg, transparent 58%, #2f6f8f 58%, #3d86a8 100%),
+        linear-gradient(90deg, #f4c27a, #f0a661 45%, #e8875a);
+      position: relative; overflow: hidden;
+    }
+    .photo::before {
+      content: ""; position: absolute; left: 8%; right: 30%; bottom: 42%; height: 46%;
+      background: repeating-linear-gradient(90deg, #5b3a2e 0 14px, #74493a 14px 22px, #8c5a45 22px 40px, #4a2f26 40px 52px);
+      border-radius: 3px 3px 0 0;
+    }
+    .caption { margin: 0 0 12px; font-size: 12.5px; color: #6b7686; }
+    p { margin: 0 0 11px; }
+    blockquote { margin: 0 0 11px; padding: 2px 0 2px 14px; border-left: 3px solid #0c4076; font-style: italic; color: #2d3948; }
+    .cookies { margin: 12px 24px 0; padding: 9px 12px; border-radius: 6px; background: #eef1f5; color: #44505f; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="logo">Gradske novine</div>
+    <nav>
+      <span>Naslovna</span><span>Vesti</span><span class="here">Kultura</span><span>Sport</span><span>Vreme</span>
+    </nav>
+  </header>
+  <main>
+    <div class="tag">Kultura</div>
+    <h1 id="headline">Nova biblioteka na keju otvara vrata čitaocima</h1>
+    <p class="lead" id="lead">Čitaoce od subote čeka više od dvadeset hiljada knjiga, čitaonica sa pogledom na reku i džez veče svakog petka.</p>
+    <div class="photo" role="img" aria-label="Police sa knjigama pored reke"></div>
+    <p class="caption">Čitaonica radi svakog dana od 8 do 20 časova.</p>
+    <p id="body">Upis je besplatan za đake, studente i penzionere. Katalog može da se pretražuje i online, a u čitaonici je besplatan Wi-Fi.</p>
+    <blockquote id="quote">„Želeli smo mesto u kojem se čita, uči i druži“, kaže upravnica Ljiljana Đorđević.</blockquote>
+  </main>
+  <div class="cookies" id="cookies">We use cookies to improve your experience on our site.</div>
+</body>
+</html>
