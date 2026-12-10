@@ -17,15 +17,11 @@
 
 ## Инсталација
 
-Додатак сам послао у Chrome веб-продавницу и чека одобрење. Кад га одобре, овде ће стајати веза и инсталираће се једним кликом, као сваки други додатак.
+Додатак је у Chrome веб-продавници: [НТранслитерација](https://chromewebstore.google.com/detail/anjidphflocipgfmnniiekalhglgoame). Отворите ту страну и кликните на плаво дугме за додавање („Add to Chrome“). Инсталира се једним кликом, као сваки други додатак, и сам се ажурира кад изађе нова верзија.
 
-До тада може ручно, из zip фајла:
+После тога кликните на иконицу слагалице горе десно и закачите „НТранслитерација“ (иконица чиоде), да вам дугме увек буде при руци.
 
-1. Распакујте zip у неку фасциклу коју нећете брисати.
-2. У Chrome-у у поље за адресу укуцајте `chrome://extensions` и притисните Enter.
-3. Горе десно укључите „Developer mode“.
-4. Кликните на „Load unpacked“ и изаберите фасциклу коју сте распаковали.
-5. Кликните на иконицу слагалице горе десно и закачите „НТранслитерација“ (иконица чиоде), да вам дугме увек буде при руци.
+Ко хоће да га учита ручно, из кода, упутство је у [ZA-PROGRAMERE.md](ZA-PROGRAMERE.md).
 
 ## Како се користи
 
@@ -97,4 +93,4 @@
 
 ## In English
 
-NTransliteracija is a Chrome extension that switches Serbian text on web pages from Latin to Cyrillic script and back, for the whole page or just the text you select. It can remember the script you picked for a site, it leaves English text and names alone, and it sends nothing to the internet. The settings are in Serbian with an English switch. The code is in the public domain ([The Unlicense](LICENSE)). The privacy statement, in Serbian and English, is in [PRIVATNOST.md](PRIVATNOST.md). There is also a web version at [ntransliterate.dzoni.net](https://ntransliterate.dzoni.net/).
+NTransliteracija is a Chrome extension that switches Serbian text on web pages from Latin to Cyrillic script and back, for the whole page or just the text you select. Install it from the [Chrome Web Store](https://chromewebstore.google.com/detail/anjidphflocipgfmnniiekalhglgoame). It can remember the script you picked for a site, it leaves English text and names alone, and it sends nothing to the internet. The settings are in Serbian with an English switch. The code is in the public domain ([The Unlicense](LICENSE)). The privacy statement, in Serbian and English, is in [PRIVATNOST.md](PRIVATNOST.md). There is also a web version at [ntransliterate.dzoni.net](https://ntransliterate.dzoni.net/).
